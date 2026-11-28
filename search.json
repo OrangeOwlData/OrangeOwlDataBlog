@@ -1,0 +1,19 @@
+{
+  "articles": [
+    {
+      "path": "about.html",
+      "title": "About Orange Owl Data",
+      "author": [],
+      "contents": "\nMy objective with this blog, is to document, analyze, visualize, and communicate all things data. I have extensive experience with managing various aspects of financial enterprise information systems. When I am out of the office, I enjoy loud music, good food, gardening, and learning new things.\nSocials and other websites\nTxitter: @OrangeOwlData\nyoutube: Orange Owl Data\ngithub: OrangeOwlData\nsubstack OrangeOwlData\ninstagram OrangeOwlData\n\n\n\n",
+      "last_modified": "2026-11-28T10:18:07-06:00"
+    },
+    {
+      "path": "index.html",
+      "title": "🦉 Orange Owl Data Blog",
+      "author": [],
+      "contents": "\n\n\n\n",
+      "last_modified": "2026-11-28T10:18:07-06:00"
+    }
+  ],
+  "collections": ["posts/posts.json"]
+}
